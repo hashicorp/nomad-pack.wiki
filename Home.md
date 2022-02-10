@@ -135,7 +135,7 @@ Pull Requests and feedback on both repositories are welcome!
 
 ## Additional Documentation
 
-- [Detailed Usage Guide](../docs/detailed-usage.md)
+- [Detailed Usage Guide](Detailed-Nomad-Pack-Usage)
 - [How to Write Your Own Pack](../docs/writing-packs.md)
 - [Contributing](../docs/contributing.md)
 
