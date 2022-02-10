@@ -1,5 +1,3 @@
-# Nomad Pack
-
 Nomad Pack is currently a Tech Preview.
 
 Nomad Pack is a templating and packaging tool used with [HashiCorp Nomad](https://www.nomadproject.io).
