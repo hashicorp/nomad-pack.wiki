@@ -1,5 +1,3 @@
-# Detailed Nomad Pack Usage
-
 This guide will go into detail on Nomad Pack usage and commands.
 
 For an overview on basic use, see the repository [README](../README.md).
