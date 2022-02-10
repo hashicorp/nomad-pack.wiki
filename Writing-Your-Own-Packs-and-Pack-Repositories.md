@@ -1,6 +1,6 @@
 This guide will walk you through the steps involved in writing your own packs and pack registries.
 
-For information on basic use, see the repository [Home](../README.md), and for more detailed use, see
+For information on basic use, see the repository [README](Home), and for more detailed use, see
 the [detailed usage documentation](Detailed-Nomad-Pack-Usage).
 
 ## Step One: Create a Custom Registry
