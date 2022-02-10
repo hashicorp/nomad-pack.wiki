@@ -114,7 +114,7 @@ Nomad Pack is valuable when used with official and community packs, but many use
 use their own.
 
 Converting your existing Nomad job specifications into reusable packs is achievable in a few steps,
-see the [Writing Packs documentation](/docs/writing-packs.md) for more details.
+see the [Writing Packs documentation](Writing-Your-Own-Packs-and-Pack-Repositories) for more details.
 
 ## Pack Registries
 
@@ -136,7 +136,7 @@ Pull Requests and feedback on both repositories are welcome!
 ## Additional Documentation
 
 - [Detailed Usage Guide](Detailed-Nomad-Pack-Usage)
-- [How to Write Your Own Pack](../docs/writing-packs.md)
+- [How to Write Your Own Pack](Writing-Your-Own-Packs-and-Pack-Repositories)
 - [Contributing](../docs/contributing.md)
 
 
