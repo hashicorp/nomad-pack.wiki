@@ -5,17 +5,17 @@
 ---
 # Commands
 ## Pack Commands
-- [destroy](commands/destroy.md)
-- [info](commands/info.md)
-- [plan](commands/plan.md)
-- [render](commands/render.md)
-- [run](commands/run.md)
-- [status](commands/status.md)
-- [stop](commands/stop.md)
+- [destroy](destroy.md)
+- [info](info.md)
+- [plan](plan.md)
+- [render](render.md)
+- [run](run.md)
+- [status](status.md)
+- [stop](stop.md)
 ## Registry Commands
-- [registry](commands/registry.md)
-- [registry add](commands/registry-add.md)
-- [registry delete](commands/registry-delete.md)
-- [registry list](commands/registry-list.md)
+- [registry](registry.md)
+- [registry add](registry-add.md)
+- [registry delete](registry-delete.md)
+- [registry list](registry-list.md)
 ## Other Commands
-- [version](commands/version.md)
+- [version](version.md)
