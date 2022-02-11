@@ -1,10 +1,3 @@
----
-layout: commands
-page_title: "Commands: Destroy"
-sidebar_title: "destroy"
-description: "Delete an existing pack"
----
-
 # Nomad-Pack Destroy
 
 Command: `nomad-pack destroy`
