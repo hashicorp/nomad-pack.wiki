@@ -11,7 +11,7 @@
 - [render](render.md)
 - [run](run.md)
 - [status](status.md)
-- [stop](stop.md)
+- [stop](stop)
 ## Registry Commands
 - [registry](registry.md)
 - [registry add](registry-add.md)
