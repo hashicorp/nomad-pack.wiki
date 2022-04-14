@@ -13,9 +13,9 @@
 - [status](status.md)
 - [stop](stop)
 ## Registry Commands
-- [registry](registry.md)
-- [registry add](registry-add.md)
-- [registry delete](registry-delete.md)
-- [registry list](registry-list.md)
+- [registry](registry)
+- [registry add](registry-add)
+- [registry delete](registry-delete)
+- [registry list](registry-list)
 ## Other Commands
 - [version](version.md)
